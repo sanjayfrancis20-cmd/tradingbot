@@ -1,0 +1,12 @@
+2026-02-03 08:34:50,117 - trading_bot - INFO - Initialized Binance Client (Testnet: True)
+2026-02-03 08:34:50,120 - trading_bot - INFO - Sending order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-02-03 08:34:51,098 - trading_bot - ERROR - Binance API Error: Code=-2014, Message=API-key format invalid.
+2026-02-03 08:34:51,113 - trading_bot - ERROR - CLI Order Failure: APIError(code=-2014): API-key format invalid.
+2026-02-03 08:38:40,878 - trading_bot - INFO - Initialized Binance Client (Testnet: True)
+2026-02-03 08:38:40,879 - trading_bot - INFO - Sending order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-02-03 08:38:42,810 - trading_bot - ERROR - Binance API Error: Code=-2014, Message=API-key format invalid.
+2026-02-03 08:38:42,816 - trading_bot - ERROR - CLI Order Failure: APIError(code=-2014): API-key format invalid.
+2026-02-03 08:41:29,554 - trading_bot - INFO - Initialized Binance Client (Testnet: True)
+2026-02-03 08:41:29,556 - trading_bot - INFO - Sending order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-02-03 08:41:30,439 - trading_bot - ERROR - Binance API Error: Code=-2014, Message=API-key format invalid.
+2026-02-03 08:41:30,461 - trading_bot - ERROR - CLI Order Failure: APIError(code=-2014): API-key format invalid.
